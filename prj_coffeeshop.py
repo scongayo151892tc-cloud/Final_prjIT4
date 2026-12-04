@@ -15,9 +15,9 @@ if "page" not in st.session_state:
 
 
 # --- LOAD LOCAL GIF BACKGROUND ---
-def get_base64_gif(gif_path):
+def get_base64_gif(bg_white):
   try:
-    with open(gif_path, "rb") as f:
+    with open(bg_white, "rb") as f:
       return base64.b64encode(f.read()).decode()
   except FileNotFoundError:
     return None
